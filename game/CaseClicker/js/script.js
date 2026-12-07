@@ -22799,7 +22799,7 @@ function beatboy() {
 //cases -> case# -> rarity  -> weaponname, price, img
 //cases -> case1 -> milspec -> weap1.name
 
-//blues = 70%, purple = 20%, pink = 5%, red = 2.50%, knife = 0.50%
+//blues = 10%, purple = 15%, pink = 20%, red = 30%, knife = 25%
 
 var rarityValue = {
 	milspec: 0.75,
