@@ -22802,11 +22802,11 @@ function beatboy() {
 //blues = 10%, purple = 15%, pink = 20%, red = 30%, knife = 25%
 
 var rarityValue = {
-	milspec: 0.75,
-	restricted: 0.92,
-	classified: 0.97,
-	stattrak: 0.98,
-	covert: 0.995
+	milspec: 0.9999,
+	restricted: 0.9999,
+	classified: 0.9999,
+	stattrak: 0.8,
+	covert: 0.9
 };
 
 function randSkin() {
