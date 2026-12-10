@@ -8,7 +8,7 @@ button.addEventListener('click', function(event) {
 
   if (tab) {
     tab.location.href =
-      'https://github.aeonify.org/game/';
+      'https://sussy.aeonify.org/game/';
   } else {
     this.innerText = 'Popup blocked';
   }
